@@ -16,6 +16,8 @@ import sys
 from pathlib import Path
 from typing import Dict, Set, Tuple
 
+import utils.transport
+import utils.session
 # Allowlist for .rs files that are legitimately outside crate src/ directories
 ALLOWLISTED_ROOT_FILES = {
     "build.rs",
